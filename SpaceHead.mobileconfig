@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Tối Ưu Game V2 💠</string>
+			<key>PayloadIdentifier</key>
+			<string>com.payload.mode</string>
+			<key>PayloadType</key>
+			<string>com.payload.modegame</string>
+			<key>PayloadUUID</key>
+			<string>EE988C24-FD97-4104-8315-15D329F89233</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>BÁM TÂM-ÊM TÂM PRO V2 🚀</string>
+			<key>PayloadIdentifier</key>
+			<string>com.payload.background</string>
+			<key>PayloadType</key>
+			<string>com.background.payload</string>
+			<key>PayloadUUID</key>
+			<string>261E128A-9AD2-47C5-B9C1-40E09A301B21</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Privacy &amp; Performance</string>
+			<key>PayloadIdentifier</key>
+			<string>com.payload.privacy</string>
+			<key>PayloadType</key>
+			<string>com.payload.privacy</string>
+			<key>PayloadUUID</key>
+			<string>0CCD8DBB-33F3-4DF5-ADE5-54E3C3FEE9B9</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>CardDAVAccountDescription</key>
+			<string>NguyenThanh-AnTiCrack-Sever</string>
+			<key>CardDAVHostName</key>
+			<string>TikTok:tienthanhdzvlxx.iloveyou
+&lt;-&gt; Zalo : 0337145332
+&lt;-&gt; Fb : https://www.facebook.com/share/19TdRRiFiV/?mibextid=wwXIfr</string>
+			<key>CardDAVPassword</key>
+			<string>9999</string>
+			<key>CardDAVPort</key>
+			<integer>1</integer>
+			<key>CardDAVUsername</key>
+			<string>@ngtienthanh.iloveyou💗</string>
+			<key>PayloadDisplayName</key>
+			<string>Contacts Me</string>
+			<key>PayloadIdentifier</key>
+			<string>com.contact/ngtienthanh.plisteditor/0302</string>
+			<key>PayloadType</key>
+			<string>com.apple.carddav.account</string>
+			<key>PayloadUUID</key>
+			<string>ABCFERT-2727910-HOSTHWGWUW</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Zalo:0337.145.332</string>
+	<key>PayloadDisplayName</key>
+	<string>Configurations Pro V2 ⚙️</string>
+	<key>PayloadIdentifier</key>
+	<string>com.apple.list</string>
+	<key>PayloadOrganization</key>
+	<string>Nguyễn Thành</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>Device</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>84DC0F87-9C1C-4015-9902-763651A356B078</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<string>head<moderm<string>
+	<key>PayloadMode</key>
+	<intege>fps<Modegame/integer>
+	<string>Moderm/inhead:body<string>
+<plist>
+<dict>
